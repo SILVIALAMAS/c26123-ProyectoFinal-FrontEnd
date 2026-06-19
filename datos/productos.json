@@ -1,0 +1,42 @@
+[
+  {
+    "id": "aladin",
+    "title": "Aladín",
+    "description": "Únete a Aladín, un astuto joven callejero, en una emocionante aventura llena de magia, romance y humor.",
+    "price": 2500,
+    "image": "./img/aladin.jpeg",
+    "alt": "Aladín"
+  },
+  {
+    "id": "guardianes",
+    "title": "Guardianes de la galaxia",
+    "description": "Únete a un equipo de inadaptados cósmicos en una épica aventura por el universo con acción y humor.",
+    "price": 4000,
+    "image": "./img/guardianes.jpeg",
+    "alt": "Guardianes de la galaxia"
+  },
+  {
+    "id": "increibles",
+    "title": "Increíbles 2",
+    "description": "La familia Parr regresa con más acción y emoción mientras Mr. Increíble y Elastigirl enfrentan nuevos desafíos.",
+    "price": 3000,
+    "image": "./img/increibles.jpeg",
+    "alt": "Increíbles 2"
+  },
+  {
+    "id": "intensamente",
+    "title": "Intensamente",
+    "description": "Sumérgete en la mente de una niña y conoce a sus emociones en una aventura interna llena de risas y lecciones.",
+    "price": 2800,
+    "image": "./img/intensamente.jpeg",
+    "alt": "Intensamente"
+  },
+  {
+    "id": "vida-de-pi",
+    "title": "Vida de Pi",
+    "description": "Una historia de supervivencia épica en el océano donde un joven y un tigre comparten una travesía inolvidable.",
+    "price": 5500,
+    "image": "./img/vida de pi.jpeg",
+    "alt": "Vida de Pi"
+  }
+]

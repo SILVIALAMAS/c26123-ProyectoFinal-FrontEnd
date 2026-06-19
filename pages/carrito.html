@@ -1,0 +1,58 @@
+<!-- @format -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Hoyts Cinema - Carrito</title>
+  </head>
+  <body>
+    <header>
+      <div class="logotipo div">
+        <a class="logo" href="../index.html">Hoyts Cinema</a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono">
+              <span class="icono-carrito">🛒</span>
+              Carrito <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Carrito de compra</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+      <p class="cart-intro">
+        Aquí verás el contenido de tu carrito y el número de productos
+        agregados.
+      </p>
+      <div id="acciones-carrito" class="acciones-carrito"></div>
+      <!-- Los botones de eliminar y finalizar compra se generarán aquí dinámicamente desde js -->
+      <section id="resumen-carrito"></section>
+    </main>
+    <footer>
+      <p>
+        Hoyts Cinema - Dirección: Calle Principal 123, Ciudad - Teléfono: (123)
+        456-7890
+      </p>
+      <a href="https://wa.me/1234567890" target="_blank"
+        ><img src="../img/whatsapp.png" alt="WhatsApp"
+      /></a>
+      <a href="https://www.instagram.com/hoystcinema" target="_blank"
+        ><img src="../img/social.png" alt="Instagram"
+      /></a>
+    </footer>
+    <!--agregar type="module" para que funcione el import en carrito.js-->
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>
